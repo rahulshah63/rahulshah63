@@ -1,4 +1,4 @@
-- 👋 Hi,I am Achi
+- 👋 Hi,I am Rahul.
 - 👀 I’m interested in BlockChain, Web development and AI.
 - 🌱 I’m currently learning webs and blocks.
 - 💞️ I’m looking to collaborate on any project which suits me.
